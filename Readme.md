@@ -22,8 +22,8 @@ This project is based on the [roadmap.sh Expense Tracker](https://roadmap.sh/pro
 ### Installation
 
 ```bash
-git clone <your-repo-url>
-cd expense-tracker
+git clone https://github.com/ShubhangiMishra215/Expense-Tracker.git
+cd Expense-Tracker
 ```
 
 No additional dependencies are required — this project uses only Node's built-in `fs` module.
